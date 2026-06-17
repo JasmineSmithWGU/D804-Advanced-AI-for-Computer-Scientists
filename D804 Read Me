@@ -1,0 +1,59 @@
+#Using AI to Resolve Challenges project
+
+##Project Overview
+This project uses AI systems on 2 sets of data to leverage complex data structures and algorthms. A Random Forest Machine Learning Algorithm was used as an advanced AI method to analyze and predict outcomes using Netflix data from Kaggle. A Bayesian network model was used as a probabilistic method on Student Performance data in Kaggle. Both models were developed using Python in a Jupyter Notebook environment to demonstrate end-to-end machine learning workflow concepts.
+
+The purpose of this project is to evaluate the integration of advanced AI techniques using data engineering skills. 
+
+##Objective
+ - Clean and process Netflix and Student Performance data
+ - Develop a Random Forest and Bayesian network model
+ - Train both models using histroical data
+ - Validate model performance 
+ - Optimize models
+ - Explore deployment options
+
+#Technologies used
+
+##Programming Lanugage
+Python
+
+##Libraries
+- Pandas
+- NumPy
+- MatplotLib
+
+##Development environment
+-Jupyter Notebook
+
+# Data Information
+
+## Dataset Name
+- Netflix 
+- Student Performance
+
+##Model Names
+- Model Name: D804_PA_Model_NetflixRandomForest 
+- Model Name: D804_PA_Model_StudentPerformance 
+- Optimized Model: D804_PA_Optimization_StudentPerformance 
+- Optimized Model: D804_PA_Opitmization_NetflixRandomForest 
+
+##Source 
+https://www.kaggle.com/datasets/sanyamdhadiwal2302/netflix-data
+https://www.kaggle.com/datasets/lightningxyz/student-performance-dataset
+
+#Machine Learning Method
+Random Forest algorthms
+Bayesian Network 
+
+##Why were these chosen?
+- Random Forest improves prediction accuracy, reduces overfitting, and handles large datasets.
+- Bayesian Network identifies dependencies between features, provides predictions, and works well with educational data. 
+
+##Data Processing
+- Remove missing values
+- Split data into test and training data
+- Encode categorical variables
+- Select relevant features 
+
+
